@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Auxílio Pescador | Portal Oficial do Município</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        .hero-section {
+            background-color: #0f172a;
+        }
+
+        .border-official {
+            border-left: 4px solid #0f172a;
+        }
+
+        .img-container {
+            background-color: #f8fafc;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .img-full-view {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            transition: transform 0.3s ease;
+        }
+
+        .step-number {
+            width: 32px;
+            height: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #0f172a;
+            color: white;
+            border-radius: 50%;
+            font-weight: bold;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- Barra de Governo Superior -->
+    <div class="bg-slate-200 py-1 border-b border-slate-300">
+        <div class="container mx-auto px-6 flex justify-between items-center text-[10px] font-bold text-slate-500 uppercase tracking-widest">
+            <span>Portal da Transparência</span>
+            <div class="flex space-x-4">
+                <a href="#" class="hover:text-slate-800">Acesso à Informação</a>
+                <a href="#" class="hover:text-slate-800">Legislação</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header Principal -->
+    <header class="sticky top-0 z-50 bg-white border-b border-slate-200">
+        <nav class="container mx-auto px-6 py-5 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <div class="bg-slate-900 p-2 rounded">
+                    <i class="fas fa-anchor text-white"></i>
+                </div>
+                <div class="border-l border-slate-300 pl-3">
+                    <h1 class="font-extrabold text-xl leading-none text-slate-900 tracking-tight text-nowrap">AUXÍLIO PESCADOR</h1>
+                    <span class="text-xs font-medium text-slate-500 uppercase tracking-tighter italic">Secretaria Municipal de Pesca</span>
+                </div>
+            </div>
+            
+            <div class="hidden lg:flex space-x-8 font-semibold text-sm uppercase tracking-wide">
+                <a href="#inicio" class="text-slate-600 hover:text-slate-900 transition">Início</a>
+                <a href="#requisitos" class="text-slate-600 hover:text-slate-900 transition">Requisitos</a>
+                <a href="#documentos" class="text-slate-600 hover:text-slate-900 transition">Documentos</a>
+                <a href="#onde" class="text-slate-600 hover:text-slate-900 transition">Onde Fazer</a>
+            </div>
+
+            <a href="#onde" class="bg-slate-900 text-white px-5 py-2.5 text-sm font-bold hover:bg-slate-800 transition">
+                CONSULTAR
+            </a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero-section py-24 text-white">
+        <div class="container mx-auto px-6 text-center md:text-left">
+            <div class="max-w-3xl">
+                <div class="inline-block border border-white/30 bg-white/10 px-3 py-1 mb-6">
+                    <span class="text-xs font-bold uppercase tracking-widest">Comunicado Oficial</span>
+                </div>
+                <h2 class="text-4xl md:text-5xl font-extrabold mb-6 leading-tight">Segurança e Valorização da Pesca Artesanal</h2>
+                <p class="text-xl text-slate-300 mb-10 leading-relaxed font-light">Programa permanente de auxílio financeiro destinado ao fortalecimento da economia local e apoio às famílias pesqueiras do município.</p>
+                <div class="flex flex-wrap gap-4 justify-center md:justify-start">
+                    <a href="#requisitos" class="bg-white text-slate-900 px-8 py-3 font-bold hover:bg-slate-100 transition">
+                        CRITÉRIOS DE ADMISSÃO
+                    </a>
+                    <a href="#documentos" class="border border-white/50 text-white px-8 py-3 font-bold hover:bg-white/10 transition">
+                        DOCUMENTAÇÃO
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Indicadores Oficiais -->
+    <section class="container mx-auto px-6 -mt-10 relative z-10">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-0 shadow-2xl">
+            <div class="bg-white p-8 border-r border-slate-100">
+                <h3 class="text-slate-500 font-bold uppercase text-xs mb-2 tracking-widest">Subsídio Mensal</h3>
+                <p class="text-3xl font-black text-slate-900">R$ 300,00</p>
+            </div>
+            <div class="bg-white p-8 border-r border-slate-100">
+                <h3 class="text-slate-500 font-bold uppercase text-xs mb-2 tracking-widest">Fluxo de Pagamento</h3>
+                <p class="text-3xl font-black text-slate-900">MENSAL</p>
+            </div>
+            <div class="bg-white p-8 border-b-4 border-slate-900">
+                <h3 class="text-slate-500 font-bold uppercase text-xs mb-2 tracking-widest">Status da Inscrição</h3>
+                <p class="text-3xl font-black text-slate-900">ABERTO</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- O Programa -->
+    <section id="programa" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div class="order-2 lg:order-1 space-y-6">
+                    <div class="w-12 h-1 bg-slate-900"></div>
+                    <h2 class="text-3xl font-bold text-slate-900 uppercase tracking-tight">Institucional</h2>
+                    <p class="text-slate-600 leading-relaxed italic">
+                        "A pesca artesanal representa não apenas uma atividade económica, mas a preservação da identidade cultural do nosso município."
+                    </p>
+                    <p class="text-slate-600 leading-relaxed">
+                        O <strong>Auxílio Pescador</strong> assegura que o trabalhador do mar tenha as condições mínimas de subsistência e dignidade, especialmente em épocas de crise ambiental.
+                    </p>
+                    
+                    <!-- Grupos Prioritários -->
+                    <div class="bg-slate-50 p-6 border-l-4 border-slate-900 mt-8">
+                        <h4 class="font-bold text-slate-900 uppercase text-xs mb-4 tracking-widest">Grupos Prioritários</h4>
+                        <ul class="space-y-3">
+                            <li class="flex items-center text-sm text-slate-700">
+                                <i class="fas fa-check-circle text-slate-900 mr-2"></i> Famílias com filhos menores
+                            </li>
+                            <li class="flex items-center text-sm text-slate-700">
+                                <i class="fas fa-check-circle text-slate-900 mr-2"></i> Mulheres chefes de família
+                            </li>
+                            <li class="flex items-center text-sm text-slate-700">
+                                <i class="fas fa-check-circle text-slate-900 mr-2"></i> Pescadores com 60 anos ou mais
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="order-1 lg:order-2">
+                    <div class="img-container w-full h-96 shadow-xl border-8 border-slate-50">
+                        <img src="https://i.ibb.co/8D8tyrgk/fgehehehh.png" alt="[Imagem de Pesca]" class="img-full-view">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Critérios de Elegibilidade -->
+    <section id="requisitos" class="py-24 bg-slate-100 border-y border-slate-200">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h3 class="text-2xl font-black text-slate-900 uppercase tracking-widest mb-4">Requisitos de Admissão</h3>
+                <p class="text-slate-500 max-w-xl mx-auto text-sm">Verifique se você se enquadra nos critérios obrigatórios do programa.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- RGP Ativo -->
+                <div class="bg-white p-8 border border-slate-200 flex gap-6">
+                    <i class="fas fa-id-card fa-2x text-slate-900"></i>
+                    <div>
+                        <h4 class="font-bold text-slate-900 uppercase text-xs mb-2">RGP Ativo</h4>
+                        <p class="text-sm text-slate-600">Obrigatório possuir o Registro Geral da Pesca válido e regularizado.</p>
+                    </div>
+                </div>
+                <!-- Residência Local -->
+                <div class="bg-white p-8 border border-slate-200 flex gap-6">
+                    <i class="fas fa-map-marker-alt fa-2x text-slate-900"></i>
+                    <div>
+                        <h4 class="font-bold text-slate-900 uppercase text-xs mb-2">Residência Local</h4>
+                        <p class="text-sm text-slate-600">Deve residir no município há pelo menos 12 meses ininterruptos.</p>
+                    </div>
+                </div>
+                <!-- Renda Familiar -->
+                <div class="bg-white p-8 border border-slate-200 flex gap-6">
+                    <i class="fas fa-users fa-2x text-slate-900"></i>
+                    <div>
+                        <h4 class="font-bold text-slate-900 uppercase text-xs mb-2">Renda Familiar</h4>
+                        <p class="text-sm text-slate-600">Renda máxima familiar de até 2 salários mínimos totais.</p>
+                    </div>
+                </div>
+                <!-- Sem Vínculo -->
+                <div class="bg-white p-8 border border-slate-200 flex gap-6">
+                    <i class="fas fa-user-slash fa-2x text-slate-900"></i>
+                    <div>
+                        <h4 class="font-bold text-slate-900 uppercase text-xs mb-2">Sem Vínculo</h4>
+                        <p class="text-sm text-slate-600">Não possuir emprego formal ativo ou vínculo estatutário.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Documentos Necessários -->
+    <section id="documentos" class="py-24 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="max-w-5xl mx-auto border-official pl-6 mb-16">
+                <h3 class="text-3xl font-black text-slate-900 uppercase tracking-tight">Documentos Necessários</h3>
+                <p class="text-slate-600 mt-2">Prepare a documentação original e cópia para o atendimento.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Doc 1 -->
+                <div class="p-6 bg-slate-50 border border-slate-100 flex flex-col h-full">
+                    <div class="step-number mb-4">1</div>
+                    <h4 class="font-bold text-slate-900 text-xs uppercase mb-2">RG e CPF</h4>
+                    <p class="text-xs text-slate-500 leading-relaxed">Documento original e cópia.</p>
+                </div>
+                <!-- Doc 2 -->
+                <div class="p-6 bg-slate-50 border border-slate-100 flex flex-col h-full">
+                    <div class="step-number mb-4">2</div>
+                    <h4 class="font-bold text-slate-900 text-xs uppercase mb-2">Comprovante de Residência</h4>
+                    <p class="text-xs text-slate-500 leading-relaxed">Recibo de luz, água ou autodeclaração.</p>
+                </div>
+                <!-- Doc 3 -->
+                <div class="p-6 bg-slate-50 border border-slate-100 flex flex-col h-full">
+                    <div class="step-number mb-4">3</div>
+                    <h4 class="font-bold text-slate-900 text-xs uppercase mb-2">RGP Atualizado</h4>
+                    <p class="text-xs text-slate-500 leading-relaxed">Carteira de pescador profissional ativa.</p>
+                </div>
+                <!-- Doc 4 -->
+                <div class="p-6 bg-slate-50 border border-slate-100 flex flex-col h-full">
+                    <div class="step-number mb-4">4</div>
+                    <h4 class="font-bold text-slate-900 text-xs uppercase mb-2">Comprovante de Renda</h4>
+                    <p class="text-xs text-slate-500 leading-relaxed">Folha de resumo do CadÚnico atualizada.</p>
+                </div>
+            </div>
+
+            <!-- Recadastramento Aviso -->
+            <div class="mt-12 p-8 bg-amber-50 border border-amber-200 flex items-center gap-6">
+                <i class="fas fa-exclamation-triangle text-amber-600 fa-2x"></i>
+                <div>
+                    <h4 class="font-bold text-amber-900 uppercase text-sm">Recadastramento Anual</h4>
+                    <p class="text-amber-800 text-sm">Atenção pescador: A atualização é obrigatória para não perder o benefício.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Onde Fazer -->
+    <section id="onde" class="py-24 bg-slate-900 text-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h3 class="text-3xl font-black uppercase tracking-widest mb-4">Onde fazer?</h3>
+                <p class="text-slate-400 max-w-xl mx-auto text-sm">Procure um dos postos de atendimento autorizados.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <div class="flex gap-6 items-start">
+                    <div class="bg-white/10 p-4 rounded">
+                        <i class="fas fa-building fa-2x"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-bold mb-2">Secretaria de Agricultura e Pesca</h4>
+                        <p class="text-slate-400 text-sm">Horário: 08:00 às 17:00 (Seg à Sex)</p>
+                    </div>
+                </div>
+                <div class="flex gap-6 items-start">
+                    <div class="bg-white/10 p-4 rounded">
+                        <i class="fas fa-hands-helping fa-2x"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-bold mb-2">CRAS mais próximo</h4>
+                        <p class="text-slate-400 text-sm">Verifique o posto de atendimento do seu bairro.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 text-white pt-20 pb-10">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-start gap-12 mb-20">
+                <div class="max-w-xs">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <i class="fas fa-anchor text-slate-500 fa-xl"></i>
+                        <span class="text-lg font-black uppercase tracking-tighter">Auxílio Pescador</span>
+                    </div>
+                    <p class="text-slate-500 text-xs leading-relaxed">Portal oficial para transparência e gestão do benefício municipal ao pescador artesanal.</p>
+                </div>
+                <div class="text-slate-500 text-xs space-y-2 uppercase font-bold tracking-widest">
+                    <p class="text-white mb-4">Governo Municipal</p>
+                    <p>Secretaria de Agricultura e Pesca</p>
+                    <p>pesca@prefeitura.gov.br</p>
+                </div>
+            </div>
+            <div class="border-t border-slate-900 pt-10 text-[10px] text-slate-600 font-bold uppercase tracking-widest flex justify-between">
+                <p>&copy; 2024 Administração Municipal</p>
+                <p>Governo Transparente</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
+    
+  </body>
+  
+</html>
